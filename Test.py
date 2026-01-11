@@ -2,6 +2,10 @@ import turtle as t
 import random
 
 print("Executing")
+
+a = 10
+b = 20
+
 tim = t.Turtle()
 colour = ['red',
           'green',
