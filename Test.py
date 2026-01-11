@@ -1,5 +1,7 @@
 import turtle as t
 import random
+
+print("Executing")
 tim = t.Turtle()
 colour = ['red',
           'green',
